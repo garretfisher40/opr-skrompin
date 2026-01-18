@@ -1,0 +1,7 @@
+{
+  "name": "Sistem Penjana OPR Digital SK Rompin",
+  "description": "A professional web application to generate one-page reports (OPR) for school activities with integrated PDF generation and image uploading.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
